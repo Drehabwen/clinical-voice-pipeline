@@ -1,0 +1,10 @@
+[project]
+name = "clinical-voice-pipeline"
+version = "0.1.0"
+description = "Technical experiments for structuring clinical dictation."
+requires-python = ">=3.10"
+authors = [{name = "Drehabwen"}]
+license = {text = "MIT"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
